@@ -1,0 +1,11 @@
+# Supabase local development config
+# See: https://supabase.com/docs/guides/cli
+
+[project]
+id = "coldcraft"
+
+[api]
+enabled = true
+
+[db]
+major_version = 15
